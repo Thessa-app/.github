@@ -1,4 +1,4 @@
-
+![Thessa Banner](https://github.com/Thessa-app/.github/blob/main/profile/banner.png)
 # Thessa, the thesis assistant
 
 A good thesis is a pleasure to read. The rubric still has to be checked. Thessa puts the required parts of a thesis proposal side by side, so supervisors can look at the academic work again.
