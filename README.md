@@ -1,3 +1,4 @@
+![Thessa](https://raw.githubusercontent.com/Thessa-app/.github/main/profile/banner.png)
 
 # Thessa, the thesis assistant
 
